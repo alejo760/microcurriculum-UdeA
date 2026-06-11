@@ -9,5 +9,5 @@ transformers
 torch
 sentence-transformers
 pysqlite3-binary
-protobuf==3.20.3
+protobuf==5.29.6
 duckdb>=0.7.1
